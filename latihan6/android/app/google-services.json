@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "262914734309",
+    "project_id": "latihan-firebase-fuzy-12861",
+    "storage_bucket": "latihan-firebase-fuzy-12861.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262914734309:android:48668e73f30adee2a97c0c",
+        "android_client_info": {
+          "package_name": "com.example.latihan6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzLXCsujtF77wZkn8-zMtUs9zdEfuFPN8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262914734309:android:d0cbed783a9ce151a97c0c",
+        "android_client_info": {
+          "package_name": "com.example.latihan_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzLXCsujtF77wZkn8-zMtUs9zdEfuFPN8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
